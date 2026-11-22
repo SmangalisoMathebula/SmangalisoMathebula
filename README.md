@@ -15,6 +15,12 @@ I'm passionate about software development, problem-solving and building practica
 - Frameworks & Technologies: Entity Framework Core
 - Tools: Git, GitHub, NetBeans, MySQL Workbench, Apache Tomcat
 
+  Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,python,mysql,sqlite,git,github,linux,html,css" />
+</p>
+
  Featured Projects
 
  C# Development
