@@ -1,4 +1,7 @@
 
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Smangaliso Mathebula - Aspiring Software Engineer"/>
+</p>
 Hi, I'm Smangaliso Mathebula 
 
  Aspiring Software Engineer | C# | Java | Python | SQL
